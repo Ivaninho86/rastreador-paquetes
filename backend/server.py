@@ -764,7 +764,7 @@ He realizado [intervenciones]."
 ¿Alguna orden que pueda anticipar?"
 
 ## Ejemplo Práctico
-> "Soy Ana, enfermera de urgencias. Llamo por el Sr. García, box 3, varón de 65 años con dolor torácico. Ingresó hace 30 minutos, es diabético e hipertenso. Ahora tiene PA 90/60, FC 110, sudoración profusa. Creo que puede ser un infarto. He puesto oxígeno y canalizado vía. Necesito que venga urgente y confirme si activamos código infarto."""",
+> Soy Ana, enfermera de urgencias. Llamo por el Sr. García, box 3, varón de 65 años con dolor torácico. Ingresó hace 30 minutos, es diabético e hipertenso. Ahora tiene PA 90/60, FC 110, sudoración profusa. Creo que puede ser un infarto. He puesto oxígeno y canalizado vía. Necesito que venga urgente y confirme si activamos código infarto.""",
         "content_pt": """# Método SBAR - Comunicação de Emergências
 
 [DIAGRAM_PLACEHOLDER: sbar_communication.png]
