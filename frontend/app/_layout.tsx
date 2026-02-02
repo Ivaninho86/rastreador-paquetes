@@ -47,7 +47,17 @@ function RootLayoutNav() {
             headerShown: true, 
             title: 'Protocolo',
             headerTintColor: '#2563EB',
-            headerStyle: { backgroundColor: '#F8FAFC' }
+            headerStyle: { backgroundColor: '#F8FAFC' },
+            headerBackTitle: '',
+            headerBackVisible: true,
+            headerLeft: () => (
+              <TouchableOpacity 
+                onPress={() => router.back()} 
+                style={{ marginLeft: 8, padding: 8 }}
+              >
+                <Ionicons name="arrow-back" size={24} color="#2563EB" />
+              </TouchableOpacity>
+            ),
           }} 
         />
         <Stack.Screen 
@@ -56,7 +66,17 @@ function RootLayoutNav() {
             headerShown: true, 
             title: 'Test',
             headerTintColor: '#2563EB',
-            headerStyle: { backgroundColor: '#F8FAFC' }
+            headerStyle: { backgroundColor: '#F8FAFC' },
+            headerBackTitle: '',
+            headerBackVisible: true,
+            headerLeft: () => (
+              <TouchableOpacity 
+                onPress={() => router.back()} 
+                style={{ marginLeft: 8, padding: 8 }}
+              >
+                <Ionicons name="arrow-back" size={24} color="#2563EB" />
+              </TouchableOpacity>
+            ),
           }} 
         />
       </Stack>
