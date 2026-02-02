@@ -95,3 +95,54 @@ export async function updateSubscription(action: 'upgrade' | 'downgrade'): Promi
   const response = await apiClient.post('/api/subscription/update', { action });
   return response.data;
 }
+
+// Medications API
+export interface Medication {
+  id: string;
+  name: string;
+  category: string;
+  standard_dose: string;
+  dilution_es: string;
+  dilution_en: string;
+  dilution_pt: string;
+  route: string;
+  high_alert: boolean;
+  notes_2026: string;
+}
+
+export async function getMedications(search?: string, category?: string): Promise<Medication[]> {
+  const params = new URLSearchParams();
+  if (search) params.append('search', search);
+  if (category) params.append('category', category);
+  const response = await apiClient.get(`/api/medications?${params.toString()}`);
+  return response.data;
+}
+
+export async function getMedicationCategories(): Promise<{ categories: string[] }> {
+  const response = await apiClient.get('/api/medications/categories');
+  return response.data;
+}
+
+// Gasometry Calculator API
+export interface GasometryInput {
+  ph: number;
+  pco2: number;
+  hco3: number;
+  na: number;
+  cl: number;
+}
+
+export interface GasometryResult {
+  anion_gap: number;
+  anion_gap_interpretation: string;
+  expected_pco2_min: number;
+  expected_pco2_max: number;
+  measured_pco2: number;
+  winters_interpretation: string;
+  has_respiratory_acidosis: boolean;
+}
+
+export async function calculateGasometry(data: GasometryInput): Promise<GasometryResult> {
+  const response = await apiClient.post('/api/calculators/gasometry', data);
+  return response.data;
+}
