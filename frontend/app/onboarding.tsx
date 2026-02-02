@@ -202,13 +202,16 @@ const styles = StyleSheet.create({
   languageButtons: {
     flexDirection: 'row',
     justifyContent: 'center',
-    gap: 12,
+    gap: 8,
+    flexWrap: 'wrap',
   },
   langButton: {
-    paddingHorizontal: 32,
-    paddingVertical: 14,
+    paddingHorizontal: 20,
+    paddingVertical: 12,
     borderRadius: 12,
     backgroundColor: '#E2E8F0',
+    minWidth: 90,
+    alignItems: 'center',
   },
   langButtonActive: {
     backgroundColor: '#2563EB',
