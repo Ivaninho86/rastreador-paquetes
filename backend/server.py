@@ -791,7 +791,7 @@ Poderia vir avaliar o paciente?
 Alguma prescrição que possa antecipar?"
 
 ## Exemplo Prático
-> "Sou Ana, enfermeira da emergência. Ligo pelo Sr. Garcia, box 3, homem de 65 anos com dor torácica. Foi admitido há 30 minutos, é diabético e hipertenso. Agora tem PA 90/60, FC 110, sudorese profusa. Acredito que pode ser um infarto. Coloquei oxigênio e peguei acesso. Preciso que venha urgente e confirme se ativamos código infarto."""",
+> Sou Ana, enfermeira da emergência. Ligo pelo Sr. Garcia, box 3, homem de 65 anos com dor torácica. Foi admitido há 30 minutos, é diabético e hipertenso. Agora tem PA 90/60, FC 110, sudorese profusa. Acredito que pode ser um infarto. Coloquei oxigênio e peguei acesso. Preciso que venha urgente e confirme se ativamos código infarto.""",
         "content_en": """# SBAR Method - Emergency Communication
 
 [DIAGRAM_PLACEHOLDER: sbar_communication.png]
