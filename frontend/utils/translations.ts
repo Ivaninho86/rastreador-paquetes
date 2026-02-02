@@ -1,4 +1,4 @@
-// Translations for Spanish and Portuguese
+// Translations for Spanish, Portuguese, and English
 
 export const translations = {
   es: {
@@ -74,6 +74,31 @@ export const translations = {
     category_trauma: 'Trauma',
     category_cardiology: 'Cardiología',
     category_airway: 'Vía Aérea',
+    category_pediatrics: 'Pediatría',
+    category_procedures: 'Procedimientos',
+    category_medications: 'Medicamentos',
+    
+    // Vademecum / Medications
+    vademecum: 'Vademécum',
+    search_medications: 'Buscar medicamentos...',
+    high_alert: 'ALTO RIESGO',
+    standard_dose: 'Dosis estándar',
+    dilution: 'Dilución',
+    route: 'Vía',
+    notes: 'Notas 2026',
+    
+    // Calculators
+    calculators: 'Calculadoras',
+    gasometry_calc: 'Calculadora de Gasometría',
+    anion_gap: 'Anion Gap',
+    winters_formula: 'Fórmula de Winter',
+    expected_pco2: 'pCO2 Esperado',
+    measured_pco2: 'pCO2 Medido',
+    interpretation: 'Interpretación',
+    normal_range: 'Rango normal',
+    high_gap: 'Gap elevado',
+    resp_acidosis_warning: '⚠️ Acidosis Respiratoria Concomitante (Riesgo de Falla Respiratoria)',
+    calculate: 'Calcular',
     
     // Errors
     error: 'Error',
@@ -153,17 +178,147 @@ export const translations = {
     category_trauma: 'Trauma',
     category_cardiology: 'Cardiologia',
     category_airway: 'Via Aérea',
+    category_pediatrics: 'Pediatria',
+    category_procedures: 'Procedimentos',
+    category_medications: 'Medicamentos',
+    
+    // Vademecum / Medications
+    vademecum: 'Vademécum',
+    search_medications: 'Buscar medicamentos...',
+    high_alert: 'ALTO RISCO',
+    standard_dose: 'Dose padrão',
+    dilution: 'Diluição',
+    route: 'Via',
+    notes: 'Notas 2026',
+    
+    // Calculators
+    calculators: 'Calculadoras',
+    gasometry_calc: 'Calculadora de Gasometria',
+    anion_gap: 'Ânion Gap',
+    winters_formula: 'Fórmula de Winter',
+    expected_pco2: 'pCO2 Esperado',
+    measured_pco2: 'pCO2 Medido',
+    interpretation: 'Interpretação',
+    normal_range: 'Faixa normal',
+    high_gap: 'Gap elevado',
+    resp_acidosis_warning: '⚠️ Acidose Respiratória Concomitante (Risco de Falência Respiratória)',
+    calculate: 'Calcular',
     
     // Errors
     error: 'Erro',
     try_again: 'Tentar novamente',
     loading: 'Carregando...',
+  },
+  en: {
+    // Onboarding
+    onboarding_title: 'Medical Protocols 2026',
+    onboarding_subtitle: 'Emergency guides, AI-powered tests and official certifications.',
+    select_language: 'Select your language',
+    start_free: 'Start Free',
+    
+    // Auth
+    login: 'Log In',
+    register: 'Sign Up',
+    email: 'Email address',
+    password: 'Password',
+    name: 'Full name',
+    confirm_password: 'Confirm password',
+    forgot_password: 'Forgot your password?',
+    no_account: "Don't have an account?",
+    have_account: 'Already have an account?',
+    logging_in: 'Logging in...',
+    registering: 'Signing up...',
+    
+    // Home
+    welcome: 'Welcome',
+    home_subtitle: 'Emergency Protocols 2026',
+    quick_access: 'Quick Access',
+    your_progress: 'Your Progress',
+    protocols_completed: 'protocols completed',
+    continue_learning: 'Continue Learning',
+    
+    // Protocols
+    protocols: 'Protocols',
+    all_protocols: 'All Protocols',
+    search_protocols: 'Search protocols...',
+    premium_content: 'Premium Content',
+    premium_required: 'Premium subscription required',
+    upgrade_to_access: 'Upgrade your plan to access',
+    mark_complete: 'Mark as Complete',
+    completed: 'Completed',
+    take_test: 'Take Test',
+    
+    // Quiz
+    quiz: 'Knowledge Test',
+    generating_quiz: 'Generating questions with AI...',
+    question: 'Question',
+    of: 'of',
+    submit_answers: 'Submit Answers',
+    your_score: 'Your Score',
+    passed: 'Passed!',
+    failed: 'Not Passed',
+    correct_answers: 'correct answers',
+    retry_quiz: 'Try Again',
+    back_to_protocol: 'Back to Protocol',
+    
+    // Profile
+    profile: 'Profile',
+    my_account: 'My Account',
+    subscription: 'Subscription',
+    free_plan: 'Free Plan',
+    premium_plan: 'Premium Plan',
+    upgrade_premium: 'Upgrade to Premium',
+    cancel_subscription: 'Cancel Subscription',
+    language_settings: 'Language',
+    logout: 'Log Out',
+    statistics: 'Statistics',
+    best_score: 'Best score',
+    
+    // Categories
+    category_resuscitation: 'Resuscitation',
+    category_triage: 'Triage',
+    category_critical_care: 'Critical Care',
+    category_neurology: 'Neurology',
+    category_trauma: 'Trauma',
+    category_cardiology: 'Cardiology',
+    category_airway: 'Airway',
+    category_pediatrics: 'Pediatrics',
+    category_procedures: 'Procedures',
+    category_medications: 'Medications',
+    
+    // Vademecum / Medications
+    vademecum: 'Vademecum',
+    search_medications: 'Search medications...',
+    high_alert: 'HIGH ALERT',
+    standard_dose: 'Standard dose',
+    dilution: 'Dilution',
+    route: 'Route',
+    notes: '2026 Notes',
+    
+    // Calculators
+    calculators: 'Calculators',
+    gasometry_calc: 'Blood Gas Calculator',
+    anion_gap: 'Anion Gap',
+    winters_formula: "Winter's Formula",
+    expected_pco2: 'Expected pCO2',
+    measured_pco2: 'Measured pCO2',
+    interpretation: 'Interpretation',
+    normal_range: 'Normal range',
+    high_gap: 'High gap',
+    resp_acidosis_warning: '⚠️ Concomitant Respiratory Acidosis (Risk of Respiratory Failure)',
+    calculate: 'Calculate',
+    
+    // Errors
+    error: 'Error',
+    try_again: 'Try again',
+    loading: 'Loading...',
   }
 };
 
 export type TranslationKey = keyof typeof translations.es;
+export type Language = 'es' | 'pt' | 'en';
 
 export function t(key: TranslationKey, lang: string = 'es'): string {
-  const langTranslations = translations[lang as 'es' | 'pt'] || translations.es;
+  const langTranslations = translations[lang as Language] || translations.es;
   return langTranslations[key] || key;
 }
