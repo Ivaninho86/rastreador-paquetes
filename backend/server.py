@@ -857,7 +857,7 @@ Any orders I should anticipate?"
 ### Paso 3: Compensación
 
 #### Fórmula de Winter (Acidosis Metabólica)
-> **pCO2 esperado = (1.5 × HCO3) + 8 (±2)**
+> **pCO2 esperado = (1.5 x HCO3) + 8 (+/-2)**
 
 - Si pCO2 medido > esperado máx = Acidosis respiratoria agregada
 - Si pCO2 medido < esperado mín = Alcalosis respiratoria agregada
@@ -899,7 +899,7 @@ Any orders I should anticipate?"
 ### Passo 3: Compensação
 
 #### Fórmula de Winter (Acidose Metabólica)
-> **pCO2 esperado = (1.5 × HCO3) + 8 (±2)**
+> **pCO2 esperado = (1.5 x HCO3) + 8 (+/-2)**
 
 - Se pCO2 medido > esperado máx = Acidose respiratória agregada
 - Se pCO2 medido < esperado mín = Alcalose respiratória agregada
@@ -934,7 +934,7 @@ Any orders I should anticipate?"
 ### Step 3: Compensation
 
 #### Winter's Formula (Metabolic Acidosis)
-> **Expected pCO2 = (1.5 × HCO3) + 8 (±2)**
+> **Expected pCO2 = (1.5 x HCO3) + 8 (+/-2)**
 
 - If measured pCO2 > expected max = Concomitant respiratory acidosis
 - If measured pCO2 < expected min = Concomitant respiratory alkalosis
@@ -1478,7 +1478,7 @@ Any orders I should anticipate?"
 
 ## Fórmula de Parkland
 
-> **4ml × kg × %SCQ = Volumen en 24h**
+> **4ml x kg x %SCQ = Volumen en 24h**
 
 ### Distribución
 - **Primera mitad**: en las primeras 8h (desde la quemadura)
@@ -1486,7 +1486,7 @@ Any orders I should anticipate?"
 
 ### Ejemplo
 Paciente 70kg, 40% SCQ:
-- 4 × 70 × 40 = 11,200ml en 24h
+- 4 x 70 x 40 = 11,200ml en 24h
 - Primeras 8h: 5,600ml (700ml/h)
 - Siguientes 16h: 5,600ml (350ml/h)
 
@@ -1511,7 +1511,7 @@ Paciente 70kg, 40% SCQ:
 
 ## Fórmula de Parkland
 
-> **4ml × kg × %SCQ = Volume em 24h**
+> **4ml x kg x %SCQ = Volume em 24h**
 
 ### Distribuição
 - **Primeira metade**: nas primeiras 8h (desde a queimadura)
@@ -1546,7 +1546,7 @@ Paciente 70kg, 40% SCQ:
 
 ## Parkland Formula
 
-> **4ml × kg × %TBSA = Volume in 24h**
+> **4ml x kg x %TBSA = Volume in 24h**
 
 ### Distribution
 - **First half**: in the first 8h (from burn time)
@@ -1554,7 +1554,7 @@ Paciente 70kg, 40% SCQ:
 
 ### Example
 70kg patient, 40% TBSA:
-- 4 × 70 × 40 = 11,200ml in 24h
+- 4 x 70 x 40 = 11,200ml in 24h
 - First 8h: 5,600ml (700ml/h)
 - Next 16h: 5,600ml (350ml/h)
 
@@ -2009,7 +2009,7 @@ Paciente 70kg, 40% SCQ:
 
 ### EPOC Exacerbada
 1. **SABA + SAMA**: Salbutamol + Ipratropio
-2. **Corticoides**: Prednisona 40mg × 5 días
+2. **Corticoides**: Prednisona 40mg x 5 días
 3. **Antibióticos**: Si esputo purulento o gravedad
 4. **VNI**: Si pH <7.35 y pCO2 >45
 5. **Oxígeno**: Objetivo SatO2 88-92%
@@ -2046,7 +2046,7 @@ Paciente 70kg, 40% SCQ:
 
 ### DPOC Exacerbada
 1. **SABA + SAMA**: Salbutamol + Ipratrópio
-2. **Corticoides**: Prednisona 40mg × 5 dias
+2. **Corticoides**: Prednisona 40mg x 5 dias
 3. **Antibióticos**: Se escarro purulento ou gravidade
 4. **VNI**: Se pH <7.35 e pCO2 >45
 5. **Oxigênio**: Objetivo SatO2 88-92%
@@ -2077,7 +2077,7 @@ Paciente 70kg, 40% SCQ:
 
 ### COPD Exacerbation
 1. **SABA + SAMA**: Albuterol + Ipratropium
-2. **Corticosteroids**: Prednisone 40mg × 5 days
+2. **Corticosteroids**: Prednisone 40mg x 5 days
 3. **Antibiotics**: If purulent sputum or severity
 4. **NIV**: If pH <7.35 and pCO2 >45
 5. **Oxygen**: Target SpO2 88-92%
