@@ -87,6 +87,14 @@ export default function OnboardingScreen() {
                 Português
               </Text>
             </TouchableOpacity>
+            <TouchableOpacity
+              style={[styles.langButton, lang === 'en' && styles.langButtonActive]}
+              onPress={() => setLang('en')}
+            >
+              <Text style={[styles.langButtonText, lang === 'en' && styles.langButtonTextActive]}>
+                English
+              </Text>
+            </TouchableOpacity>
           </View>
         </View>
 
